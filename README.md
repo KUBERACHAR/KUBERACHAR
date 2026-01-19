@@ -1,6 +1,11 @@
+<p align="center">
+  <a href="https://github.com/kuberachar">
+    <img src="https://readme-typing-svg.herokuapp.com?size=24&duration=4000&color=00BFFF&center=true&vCenter=true&width=600&lines=Hi,+I'm+KUBERACHAR+A+M+👋;MERN+Full+Stack+Developer+💻;Passionate+about+building+projects+🚀">
+  </a>
+</p>
 
 ## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/kuberkushi07_acharya) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Kuberachar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kuberachar01@gmail.com) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Kuberachar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kuberachar01@gmail.com) 
 
 <p align="right"> <img src="https://komarev.com/ghpvc/?username=KUBERACHAR&label=Profile%20Views&color=0e75b6&style=flat-square" alt="visitor badge"/>
 
@@ -17,6 +22,3 @@
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=KUBERACHAR&theme=transparent&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=KUBERACHAR&icon=5&color=1)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
